@@ -10,6 +10,7 @@ resource "aws_s3_bucket_versioning" "this" {
   }
 }
 
+# TODO: doesn't apply
 data "aws_iam_policy_document" "this" {
   statement {
     sid    = "PreventDeletionOfPublishedObjects"
